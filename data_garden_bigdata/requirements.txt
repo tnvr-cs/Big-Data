@@ -1,0 +1,7 @@
+requests
+python-dotenv
+nltk
+pandas
+pytz
+ipykernel
+notebook
